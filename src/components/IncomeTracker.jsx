@@ -10,7 +10,7 @@ export default function IncomeTracker(){
     ]
     return(
         <>
-        <div className="bg-white rounded-3xl p-6 shadow-sm">
+        <div className="bg-white rounded-3xl mt-3 p-6 shadow-sm">
             <div className="flex justify-between items-center mb-4">
                 <h2 className="text-2xl font-semibold tracking-tight">Income Tracker</h2>
                 <select className="px-3 py-2 rounded-xl bg-gray-100 text-sm">
